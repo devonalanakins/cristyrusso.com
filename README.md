@@ -4,13 +4,13 @@
 
 > **Public documentation note · November 3, 2026:** This repository contains documentation for a potential future website redesign, not a verified production replacement. Professional content, licenses, rights, public claims and publication require Cristy's review.
 
-[Repository status](https://github.com/devonalanakins/cristyrusso.com) · [Current reviews](https://github.com/devonalanakins/cristyrusso.com/pulls)
+[Current reviews](https://github.com/devonalanakins/cristyrusso.com/pulls)
 
 This repository is the intended public-source home for a future redesign of Cristy's professional website, **not** evidence of a published replacement.
 
 ## Project direction
 
-The website should reflect Cristy's own professional identity and preferences: soft, welcoming, organic, accessible, and clinically credible rather than futuristic or sharp-edged. Preserve the current public site's availability while the redesign is independently reviewed.
+The website should reflect Cristy's own professional identity and preferences: welcoming, accessible, and clinically credible, with soft shapes, readable typography, and a calm visual hierarchy. Preserve the current public site's availability while the redesign is independently reviewed.
 
 ## Source status
 
